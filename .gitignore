@@ -6,9 +6,9 @@ build/
 .idea/
 *.iml
 
-# Keys — never commit these
+# Keys
 local.properties
-src/main/resources/firebase-service-account.json
+src/main/resources
 
 # Environment
 .env
