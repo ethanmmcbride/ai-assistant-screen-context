@@ -9,6 +9,7 @@ val localProps = Properties().apply {
 
 plugins {
     kotlin("jvm") version "2.0.21"
+    kotlin("plugin.compose") version "2.0.21"
     id("org.jetbrains.compose") version "1.7.3"
 }
 
