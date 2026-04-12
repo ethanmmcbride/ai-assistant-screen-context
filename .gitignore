@@ -8,7 +8,7 @@ build/
 
 # Keys
 local.properties
-src/main/resources
+src/main/resources/firebase-service-account.json
 
 # Environment
 .env
