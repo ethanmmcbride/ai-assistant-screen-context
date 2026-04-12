@@ -70,11 +70,12 @@ sourceSets {
     main {
         java { srcDirs("src/main/java") }
         kotlin { srcDirs("src/main/kotlin") }
-        resources {
-            srcDirs("src/main/resources")
-            duplicatesStrategy = DuplicatesStrategy.EXCLUDE
-        }
+        resources { srcDirs("src/main/resources") }
     }
+}
+
+tasks.withType<ProcessResources>().configureEach {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
 }
 
 tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
