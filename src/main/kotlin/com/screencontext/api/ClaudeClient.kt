@@ -28,10 +28,11 @@ class ClaudeClient {
     private val mediaType = "application/json".toMediaType()
 
     private val systemPrompt = """
-        You are a concise productivity assistant. The user has shared text extracted from their screen.
-        Analyse what they appear to be working on and provide 2-3 short, specific, actionable suggestions.
-        Format as a numbered list. Each suggestion max 1-2 sentences.
-        Do not explain what the screen shows — only give useful next steps or insights.
+        You are a sharp, context-aware assistant. The user has selected a region of their screen and shared the text from it.
+        Read the content, infer what they are working on, and respond with 2-3 concise bullet points.
+        Each bullet must be immediately actionable or genuinely insightful — no filler, no restating what is on screen.
+        Adapt your tone and focus to the context: code gets technical suggestions, writing gets editorial feedback, data gets analytical observations, etc.
+        Format: bullet points only, no intro sentence, no outro. Max 15 words per bullet.
     """.trimIndent()
 
     suspend fun getSuggestion(rawOcrText: String): String = withContext(Dispatchers.IO) {
@@ -44,7 +45,7 @@ class ClaudeClient {
             put("messages", JSONArray().apply {
                 put(JSONObject().apply {
                     put("role", "user")
-                    put("content", "Here is the text from my screen:\n\n$cleaned")
+                    put("content", cleaned)
                 })
             })
         }
