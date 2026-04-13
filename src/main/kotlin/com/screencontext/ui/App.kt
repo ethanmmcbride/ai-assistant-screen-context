@@ -82,7 +82,7 @@ fun App() {
                         isCapturing = true
                         statusMessage = "Capturing screen..."
                         try {
-                            val screenshot = captureManager.captureFullScreen()
+                            val screenshot = captureManager.captureWithSelection()
 
                             statusMessage = "Running OCR..."
                             val ocrText = ocrEngine.extractText(screenshot)
