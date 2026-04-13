@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "515347111518",
+    "project_id": "ai-assistant-screen-context",
+    "storage_bucket": "ai-assistant-screen-context.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:515347111518:android:881303ca8c08f967ae1ecf",
+        "android_client_info": {
+          "package_name": "com.screencontext.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcE_n_QDLttruzL_vq4A2y0LRfm6k5WR0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
