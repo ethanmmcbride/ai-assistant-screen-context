@@ -50,6 +50,7 @@ dependencies {
     // Firebase BOM — manages Firebase versions
     implementation(platform("com.google.firebase:firebase-bom:32.8.1"))
     implementation("com.google.firebase:firebase-firestore-ktx")
+    implementation("com.google.android.material:material:1.11.0")
 
     // Coroutines
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.0")
