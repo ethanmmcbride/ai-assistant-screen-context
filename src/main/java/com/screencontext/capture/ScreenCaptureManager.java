@@ -54,7 +54,7 @@ public class ScreenCaptureManager {
         overlay.setAlwaysOnTop(true);
 
         SelectionPanel panel = new SelectionPanel(() -> {
-            Rectangle sel = panel.getSelection();
+            Rectangle sel = ((SelectionPanel) overlay.getContentPane()).getSelection();
             overlay.dispose();
             future.complete(sel);
         });
