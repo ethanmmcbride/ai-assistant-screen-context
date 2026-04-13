@@ -2,7 +2,7 @@
 .gradle/
 build/
 
-# IntelliJ / Android Studio
+# Android Studio
 .idea/
 *.iml
 

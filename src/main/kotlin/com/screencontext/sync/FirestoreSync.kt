@@ -18,7 +18,6 @@ class FirestoreSync {
 
     private fun initFirestore(): Firestore? {
         return try {
-            // This file is placed by you — never committed to git
             val serviceAccount = FileInputStream("src/main/resources/firebase-service-account.json")
 
             val options = FirebaseOptions.builder()

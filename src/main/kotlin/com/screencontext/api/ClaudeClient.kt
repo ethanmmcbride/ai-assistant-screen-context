@@ -33,9 +33,8 @@ class ClaudeClient {
         Rules:
         - Ignore any UI chrome: menu bars, toolbars, navigation text (File, Edit, View, Insert, Format, Help, etc.), browser tabs, window titles, and icon labels.
         - Focus only on the actual content — documents, code, data, messages, or whatever the user is working on.
-        - Give exactly 2-3 bullet points. Each bullet is a direct, actionable suggestion or sharp observation.
+        - Give exactly 1-3 bullet points. Each bullet is a direct, actionable suggestion or sharp observation.
         - Never hedge, never question whether the content is real, never ask for clarification.
-        - Adapt to context: code → technical suggestions, writing → editorial feedback, data → analytical insight, etc.
         - Max 15 words per bullet. No intro. No outro. Bullets only.
     """.trimIndent()
 
