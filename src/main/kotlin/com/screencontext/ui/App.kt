@@ -22,6 +22,8 @@ import com.screencontext.capture.ScreenCaptureManager
 import com.screencontext.ocr.OcrEngine
 import com.screencontext.sync.FirestoreSync
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.Dispatchers
 import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
 
@@ -82,7 +84,9 @@ fun App() {
                         isCapturing = true
                         statusMessage = "Capturing screen..."
                         try {
-                            val screenshot = captureManager.captureWithSelection()
+                            val screenshot = withContext(Dispatchers.IO) {
+                                captureManager.captureWithSelection()
+                            }
 
                             statusMessage = "Running OCR..."
                             val ocrText = ocrEngine.extractText(screenshot)
